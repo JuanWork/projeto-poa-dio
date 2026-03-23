@@ -1,0 +1,22 @@
+{
+    "name": "projeto-poa-dio",
+    "version": "1.0.0",
+    "description": "Demonstração de Orientação a Aspecto (POA) em JavaScript",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js",
+        "test": "node tests/test-conta.js",
+        "dev": "nodemon app.js"
+    },
+    "keywords": [
+        "poa",
+        "aop",
+        "JavaScript",
+        "dio"
+    ],
+    "author": "Juan",
+    "license": "MIT",
+    "devDependencies": {
+        "nodemon": "^3.1.14"
+    }
+}
